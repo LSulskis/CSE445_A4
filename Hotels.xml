@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Hotels>
+    <Hotel Rating = "4.2">
+        <Name> Westin </Name>
+        <Phone>480-968-8885</Phone>
+        <Phone>480-968-8885</Phone>
+        <Address NearestAirport = "Sky Harbor">
+            <Number>11</Number>
+            <Street>E. 7th St</Street>
+            <City>Tempe</City>
+            <State>AZ</State>
+            <Zip>85281</Zip>
+        </Address>
+    </Hotel>
+
+    <Hotel Rating = "5.0">
+        <Name> The Hilton </Name>
+        <Phone>981-967-8365</Phone>
+        <Address NearestAirport = "Arizona International">
+            <Number>551</Number>
+            <Street>Campus</Street>
+            <City>Pheonix</City>
+            <State>AZ</State>
+            <Zip>85281</Zip>
+        </Address>
+    </Hotel>
+
+    <Hotel Rating = "4.3">
+        <Name>AC Hotel Phoenix Tempe/Downtown</Name>
+        <Phone>480-642-6140</Phone>
+        <Address NearestAirport="Sky Harbor">
+            <Number>100</Number>
+            <Street>E Rio Salado Pkwy</Street>
+            <City>Tempe</City>
+            <State>AZ</State>
+            <Zip>85281</Zip>
+        </Address>
+    </Hotel>  
+
+    <Hotel>
+    <Name>Mountain Shadows Resort Scottsdale</Name>
+    <Phone>855-485-1417</Phone>
+    <Address NearestAirport="Arizona International">
+      <Number>5445</Number>
+      <Street>E Lincoln Dr</Street>
+      <City>Paradise Valley</City>
+      <State>AZ</State>
+      <Zip>85253</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.7">
+    <Name>The Phoenician, a Luxury Collection Resort</Name>
+    <Phone>480-941-8200</Phone>
+    <Phone>800-888-8234</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>6000</Number>
+      <Street>E Camelback Rd</Street>
+      <City>Scottsdale</City>
+      <State>AZ</State>
+      <Zip>85251</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.6">
+    <Name>Hotel Valley Ho</Name>
+    <Phone>480-376-2600</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>6850</Number>
+      <Street>E Main St</Street>
+      <City>Scottsdale</City>
+      <State>AZ</State>
+      <Zip>85251</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>JW Marriott Phoenix Desert Ridge Resort &amp; Spa</Name>
+    <Phone>480-293-5000</Phone>
+    <Phone>800-228-9290</Phone>
+    <Address NearestAirport="Arizona International">
+      <Number>5350</Number>
+      <Street>E Marriott Dr</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85054</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.5">
+    <Name>Arizona Biltmore, A Waldorf Astoria Resort</Name>
+    <Phone>602-955-6600</Phone>
+    <Phone>800-950-0086</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>2400</Number>
+      <Street>E Missouri Ave</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85016</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Royal Palms Resort and Spa</Name>
+    <Phone>602-840-3610</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>5200</Number>
+      <Street>E Camelback Rd</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85018</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Graduate Tempe</Name>
+    <Phone>480-967-9431</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>225</Number>
+      <Street>E Apache Blvd</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Canopy by Hilton Tempe Downtown</Name>
+    <Phone>480-968-3451</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>108</Number>
+      <Street>E University Dr</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+</Hotels>
